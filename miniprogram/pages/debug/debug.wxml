@@ -1,0 +1,87 @@
+<view class="container">
+  <view class="form-card">
+    <view class="form-title">调试记录</view>
+
+    <view class="form-item">
+      <text class="label">设备序列号</text>
+      <input
+        class="input"
+        type="text"
+        placeholder="请输入设备序列号"
+        data-field="deviceSerial"
+        bindinput="onInput"
+        value="{{deviceSerial}}"
+      />
+    </view>
+
+    <view class="form-item">
+      <text class="label">调试类型</text>
+      <picker mode="selector" bindchange="onDebugTypeChange" value="{{selectedTypeIndex}}" range="{{debugTypes}}" range-key="label">
+        <view class="picker">
+          {{debugTypes[selectedTypeIndex] ? debugTypes[selectedTypeIndex].label : '请选择'}}
+        </view>
+      </picker>
+    </view>
+
+    <view class="form-item">
+      <text class="label">电压范围</text>
+      <input
+        class="input"
+        type="text"
+        placeholder="如：0-5V"
+        data-field="voltageRange"
+        bindinput="onInput"
+        value="{{voltageRange}}"
+      />
+    </view>
+
+    <view class="form-item">
+      <text class="label">电流范围</text>
+      <input
+        class="input"
+        type="text"
+        placeholder="如：0-100A"
+        data-field="currentRange"
+        bindinput="onInput"
+        value="{{currentRange}}"
+      />
+    </view>
+
+    <view class="form-item">
+      <text class="label">温度</text>
+      <input
+        class="input"
+        type="text"
+        placeholder="如：25°C"
+        data-field="temperature"
+        bindinput="onInput"
+        value="{{temperature}}"
+      />
+    </view>
+
+    <view class="form-item">
+      <text class="label">调试结果</text>
+      <radio-group bindchange="onResultChange">
+        <label class="radio-item">
+          <radio value="pass" checked="{{debugResult === 'pass'}}" />合格
+        </label>
+        <label class="radio-item">
+          <radio value="fail" checked="{{debugResult === 'fail'}}" />不合格
+        </label>
+      </radio-group>
+    </view>
+
+    <view class="form-item">
+      <text class="label">备注</text>
+      <textarea
+        class="textarea"
+        placeholder="请输入备注信息"
+        data-field="remark"
+        bindinput="onInput"
+        value="{{remark}}"
+      />
+    </view>
+
+    <button class="submit-btn" type="primary" bindtap="submitRecord">提交记录</button>
+  </view>
+</view>

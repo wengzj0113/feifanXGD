@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "Bash(docker:*)",
+      "Bash(docker-compose:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(curl:*)",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlX2lkIjoxLCJyb2xlX2NvZGUiOiJBRE1JTiIsImV4cCI6MTc3NjAwODEyOSwidHlwZSI6ImFjY2VzcyJ9.Kem8PcL4zTRSlwlbm2gp6gyCrVy2239hzwXIAmklbr4\")",
+      "Bash(__NEW_LINE_23226f42c12a411b__ echo \"=== 直接测试 ===\")",
+      "Bash(ls:*)",
+      "Bash(pip show:*)",
+      "Bash(/d/cursorcode/feifanXGD/backend/sql/create_tables.sql:*)",
+      "Bash(D:/cursorcode/feifanXGD/backend/app/api/report.py:*)",
+      "WebSearch",
+      "WebFetch(domain:heid.info)",
+      "WebFetch(domain:www.heihuo.com)",
+      "WebFetch(domain:www.heihuo.com.cn)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(tasklist //FI \"PID eq 27224\")"
+    ]
+  }
+}

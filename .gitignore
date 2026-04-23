@@ -1,0 +1,56 @@
+# === Environment & Secrets ===
+.env
+.env.local
+.env.production
+*.env.local
+backend/.env
+
+# === Windows Artifacts ===
+nul
+
+# === Logs ===
+*.log
+backend/*.log
+frontend/*.log
+
+# === Python Caches ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+.pytest_cache/
+backend/.pytest_cache/
+
+# === Debug & Test Scripts (project root) ===
+debug_*.py
+test_*.py
+verify_*.py
+init_db.py
+
+# === SQL Init Files with Credentials ===
+mysql-init.txt
+update_hash.sql
+
+# === Uploads ===
+backend/uploads/
+
+# === Node / Frontend ===
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db

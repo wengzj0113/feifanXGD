@@ -1,0 +1,57 @@
+<view class="container">
+  <!-- 未扫码状态 -->
+  <view wx:if="{{!hasScanned}}" class="scan-area">
+    <view class="scan-icon">
+      <icon type="scan" size="80" color="#1890ff"/>
+    </view>
+    <text class="scan-tip">点击下方按钮扫码</text>
+    <button class="scan-btn" type="primary" bindtap="scanWithWx">微信扫码报工</button>
+  </view>
+
+  <!-- 已扫码状态 -->
+  <view wx:if="{{hasScanned}}" class="result-area">
+    <!-- 工单信息卡片 -->
+    <view class="card work-order-card">
+      <view class="card-title">工单信息</view>
+      <view class="info-row">
+        <text class="label">工单编号：</text>
+        <text class="value">{{workOrderInfo.wo_code}}</text>
+      </view>
+      <view class="info-row">
+        <text class="label">设备序列号：</text>
+        <text class="value">{{workOrderInfo.device_serial}}</text>
+      </view>
+      <view class="info-row">
+        <text class="label">客户名称：</text>
+        <text class="value">{{workOrderInfo.customer_name}}</text>
+      </view>
+      <view class="info-row">
+        <text class="label">状态：</text>
+        <text class="value status-{{workOrderInfo.status}}">{{workOrderInfo.status_name}}</text>
+      </view>
+    </view>
+
+    <!-- 当前工序 -->
+    <view class="card process-card" wx:if="{{processList.length > 0}}">
+      <view class="card-title">选择工序</view>
+      <picker mode="selector" bindchange="selectProcess" value="{{selectedIndex}}" range="{{processList}}" range-key="process_name">
+        <view class="picker">
+          {{selectedProcess ? selectedProcess.process_name : '请选择工序'}}
+        </view>
+      </picker>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="action-area">
+      <button class="action-btn start" type="primary" bindtap="startWork">开工</button>
+      <button class="action-btn finish" type="primary" bindtap="finishWork">完工</button>
+      <button class="action-btn bad" type="warn" bindtap="showBadReport">不良</button>
+    </view>
+
+    <!-- 再次扫码 -->
+    <view class="reset-area">
+      <button class="reset-btn" bindtap="resetScan">再次扫码</button>
+      <button class="detail-btn" bindtap="viewDetail">查看详情</button>
+    </view>
+  </view>
+</view>

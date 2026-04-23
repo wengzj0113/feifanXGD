@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/scan/scan",
+    "pages/debug/debug",
+    "pages/login/login"
+  ],
+  "window": {
+    "navigationBarTitleText": "飞凡工单MES",
+    "navigationBarBackgroundColor": "#1890ff",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#1890ff",
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/scan/scan",
+        "text": "扫码报工",
+        "iconPath": "assets/scan.png",
+        "selectedIconPath": "assets/scan-active.png"
+      },
+      {
+        "pagePath": "pages/debug/debug",
+        "text": "调试记录",
+        "iconPath": "assets/debug.png",
+        "selectedIconPath": "assets/debug-active.png"
+      }
+    ]
+  }
+}
